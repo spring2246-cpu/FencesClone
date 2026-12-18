@@ -1,0 +1,13 @@
+# 编译输出
+bin/
+obj/
+out/
+
+# IDE
+.vs/
+*.user
+*.suo
+
+# 本地诊断与配置
+diag.log
+crash.log
